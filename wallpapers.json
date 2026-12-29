@@ -30,6 +30,886 @@
       "resolution": "6000x4000",
       "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/palmy.jpg",
       "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/palmy.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Golden Valley Mountains",
+      "category": "Nature",
+      "color": "Gold",
+      "hex": "#C9A96E",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/adam-davis-4mlWDd_zezI-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/adam-davis-4mlWDd_zezI-unsplash.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Minecraft Adventure",
+      "category": "Gaming",
+      "color": "Green",
+      "hex": "#76A75A",
+      "resolution": "6002x4003",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/addy-spartacus-3JfbxoYae4A-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/addy-spartacus-3JfbxoYae4A-unsplash.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Yellow Ferrari",
+      "category": "Cars",
+      "color": "Yellow",
+      "hex": "#E8C33A",
+      "resolution": "5455x3637",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/alec-jones-WDsmqzxy8Ig-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/alec-jones-WDsmqzxy8Ig-unsplash.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Minimal White Architecture",
+      "category": "Architecture",
+      "color": "White",
+      "hex": "#D8D8D4",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/alessandro-matonti-Gs8UKNggcF0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/alessandro-matonti-Gs8UKNggcF0-unsplash.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Red Moon",
+      "category": "Space",
+      "color": "Red",
+      "hex": "#8B3737",
+      "resolution": "3000x2000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-GjwsHRIcQjU-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-GjwsHRIcQjU-unsplash.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Cherry Blossoms and Blue Sky",
+      "category": "Nature",
+      "color": "Pink",
+      "hex": "#BDA9C8",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-O85h02qZ24w-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-O85h02qZ24w-unsplash.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Cinque Terre at Sunset",
+      "category": "Architecture",
+      "color": "Orange",
+      "hex": "#D8875B",
+      "resolution": "2400x1600",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-cYrMQA7a3Wc-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-cYrMQA7a3Wc-unsplash.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Misty Monochrome Sea",
+      "category": "Minimal",
+      "color": "Gray",
+      "hex": "#777B7D",
+      "resolution": "5684x3789",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/andrei-restrepo-ltL_nczBrus-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/andrei-restrepo-ltL_nczBrus-unsplash.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Quiet Landscape",
+      "category": "Nature",
+      "color": "Gray",
+      "hex": "#89908C",
+      "resolution": "5989x3993",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bailey-mahon-JMpdblrHTrQ-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bailey-mahon-JMpdblrHTrQ-unsplash.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Tennis Court",
+      "category": "Minimal",
+      "color": "Green",
+      "hex": "#558866",
+      "resolution": "4896x2760",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bangkit-ristant-cLtDBFY4ycM-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bangkit-ristant-cLtDBFY4ycM-unsplash.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Milky Way over Snowy Mountains",
+      "category": "Space",
+      "color": "Blue",
+      "hex": "#536784",
+      "resolution": "4096x2733",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/benjamin-voros-phIFdC6lA4E-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/benjamin-voros-phIFdC6lA4E-unsplash.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Violet Abstract Forms",
+      "category": "Abstract",
+      "color": "Purple",
+      "hex": "#493D68",
+      "resolution": "3840x2400",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/boliviainteligente-37WxvlfW3to-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/boliviainteligente-37WxvlfW3to-unsplash.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Dark Fantasy Knight",
+      "category": "Gaming",
+      "color": "Black",
+      "hex": "#37363A",
+      "resolution": "3840x2073",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bradley-pelish-NPivaRqGFWw-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/bradley-pelish-NPivaRqGFWw-unsplash.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Blue Mountain Layers",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#54758C",
+      "resolution": "6000x3608",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/brady-bellini-_hpk_92Crhs-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/brady-bellini-_hpk_92Crhs-unsplash.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Monochrome Sports Car",
+      "category": "Cars",
+      "color": "Black",
+      "hex": "#343638",
+      "resolution": "5544x2981",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/chris-barbalis-9qlSGW_LgKs-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/chris-barbalis-9qlSGW_LgKs-unsplash.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Desert Sunrise",
+      "category": "Nature",
+      "color": "Orange",
+      "hex": "#C7935D",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/christoffer-engstrom-8NuHwPbO62k-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/christoffer-engstrom-8NuHwPbO62k-unsplash.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Mount Fuji at Dusk",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#34485C",
+      "resolution": "3000x2002",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/clay-banks-u27Rrbs9Dwc-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/clay-banks-u27Rrbs9Dwc-unsplash.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Turquoise Alpine Lake",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#55B8B8",
+      "resolution": "6720x4480",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/connor-jolley-Y6I4VvyN_sA-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/connor-jolley-Y6I4VvyN_sA-unsplash.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Lone Pine in Snowy Fog",
+      "category": "Nature",
+      "color": "Gray",
+      "hex": "#858C8E",
+      "resolution": "4506x3004",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/cristina-gottardi-4L-AyDJM-yM-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/cristina-gottardi-4L-AyDJM-yM-unsplash.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Orange Mountain Sunset",
+      "category": "Nature",
+      "color": "Orange",
+      "hex": "#D87842",
+      "resolution": "4896x3264",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/cristina-gottardi-CSpjU6hYo_0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/cristina-gottardi-CSpjU6hYo_0-unsplash.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Dark Forest",
+      "category": "Nature",
+      "color": "Green",
+      "hex": "#304337",
+      "resolution": "5184x3456",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/dan-otis-OYFHT4X5isg-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/dan-otis-OYFHT4X5isg-unsplash.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Stormtrooper in the Desert",
+      "category": "Gaming",
+      "color": "Beige",
+      "hex": "#B8A178",
+      "resolution": "5893x3934",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-cheung-cPF2nlWcMY4-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-cheung-cPF2nlWcMY4-unsplash.jpg"
+    },
+    {
+      "id": 25,
+      "title": "Turquoise Starry Mountain Night",
+      "category": "Space",
+      "color": "Blue",
+      "hex": "#345D70",
+      "resolution": "4717x2984",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-leone-v7daTKlZzaw-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-leone-v7daTKlZzaw-unsplash.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Blue Dunes under the Stars",
+      "category": "Space",
+      "color": "Blue",
+      "hex": "#263C5A",
+      "resolution": "5397x3602",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-olah-6KQETG8J-zI-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/daniel-olah-6KQETG8J-zI-unsplash.jpg"
+    },
+    {
+      "id": 27,
+      "title": "Sunrise behind the Mountains",
+      "category": "Nature",
+      "color": "Gold",
+      "hex": "#C89C60",
+      "resolution": "3936x2624",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/dario-jud-9-fWN3MsWss-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/dario-jud-9-fWN3MsWss-unsplash.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Swan on Dark Water",
+      "category": "Nature",
+      "color": "Black",
+      "hex": "#46494B",
+      "resolution": "4928x2828",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/davidcohen-EhSxbBCjr9A-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/davidcohen-EhSxbBCjr9A-unsplash.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Grogu in the Forest",
+      "category": "Gaming",
+      "color": "Green",
+      "hex": "#496348",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/emmanuel-denier-YiXsjwJKXmo-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/emmanuel-denier-YiXsjwJKXmo-unsplash.jpg"
+    },
+    {
+      "id": 30,
+      "title": "Colorful Comic Books",
+      "category": "Gaming",
+      "color": "Red",
+      "hex": "#C5524C",
+      "resolution": "5472x3648",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/erik-mclean-8SeJUmfahu0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/erik-mclean-8SeJUmfahu0-unsplash.jpg"
+    },
+    {
+      "id": 31,
+      "title": "White Sports Car at Sunset",
+      "category": "Cars",
+      "color": "White",
+      "hex": "#D1C9B6",
+      "resolution": "5472x3648",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/erik-mclean-ZRns2R5azu0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/erik-mclean-ZRns2R5azu0-unsplash.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Game On Neon",
+      "category": "Gaming",
+      "color": "Red",
+      "hex": "#D8424F",
+      "resolution": "5184x3456",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/evacuate21stcentury-k_pBB5wJtaU-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/evacuate21stcentury-k_pBB5wJtaU-unsplash.jpg"
+    },
+    {
+      "id": 33,
+      "title": "Red Desert Dunes",
+      "category": "Nature",
+      "color": "Red",
+      "hex": "#A94F39",
+      "resolution": "3328x2219",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/fernando-paredes-murillo-ox2w1FZ-Pw0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/fernando-paredes-murillo-ox2w1FZ-Pw0-unsplash.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Orange Ferrari on the Road",
+      "category": "Cars",
+      "color": "Orange",
+      "hex": "#D77A31",
+      "resolution": "2720x2040",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/goh-rhy-yan-f_SDCASisgs-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/goh-rhy-yan-f_SDCASisgs-unsplash.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Monochrome Chess",
+      "category": "Minimal",
+      "color": "Black",
+      "hex": "#3F4141",
+      "resolution": "5360x3248",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/hassan-pasha-7SjEuEF06Zw-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/hassan-pasha-7SjEuEF06Zw-unsplash.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Forest Canopy",
+      "category": "Nature",
+      "color": "Green",
+      "hex": "#345343",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/hc-digital-L0nLG8t7zho-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/hc-digital-L0nLG8t7zho-unsplash.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Colorful Hot Air Balloons",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#47B8D3",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ian-dooley-DuBNA1QMpPA-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ian-dooley-DuBNA1QMpPA-unsplash.jpg"
+    },
+    {
+      "id": 38,
+      "title": "Japanese City at Night",
+      "category": "Architecture",
+      "color": "Blue",
+      "hex": "#3F5369",
+      "resolution": "6000x3376",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ian-valerio-CAFq0pv9HjY-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ian-valerio-CAFq0pv9HjY-unsplash.jpg"
+    },
+    {
+      "id": 39,
+      "title": "Neon Gaming Controller",
+      "category": "Gaming",
+      "color": "Purple",
+      "hex": "#7659C4",
+      "resolution": "3872x2592",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/igor-karimov-9AmKnNZw3GA-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/igor-karimov-9AmKnNZw3GA-unsplash.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Spider-Man Collectible",
+      "category": "Gaming",
+      "color": "Red",
+      "hex": "#AD353C",
+      "resolution": "4772x3181",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jack-white-pkvecakeQjo-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jack-white-pkvecakeQjo-unsplash.jpg"
+    },
+    {
+      "id": 41,
+      "title": "Lone Figure in the Dunes",
+      "category": "Nature",
+      "color": "Beige",
+      "hex": "#B9956F",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jakob-owens-l2K7561Pj80-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jakob-owens-l2K7561Pj80-unsplash.jpg"
+    },
+    {
+      "id": 42,
+      "title": "Violet Gaming Controller",
+      "category": "Gaming",
+      "color": "Purple",
+      "hex": "#7655B5",
+      "resolution": "3812x2541",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/javier-martinez-hUD0PUczwJQ-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/javier-martinez-hUD0PUczwJQ-unsplash.jpg"
+    },
+    {
+      "id": 43,
+      "title": "Classic White Mustang",
+      "category": "Cars",
+      "color": "White",
+      "hex": "#C7C6C1",
+      "resolution": "4281x2854",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jean-philippe-delberghe-9XAnXWHu9_4-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jean-philippe-delberghe-9XAnXWHu9_4-unsplash.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Mount Fuji and Cherry Blossoms",
+      "category": "Nature",
+      "color": "Pink",
+      "hex": "#BDA5B3",
+      "resolution": "5472x3648",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jj-ying-9Qwbfa_RM94-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jj-ying-9Qwbfa_RM94-unsplash.jpg"
+    },
+    {
+      "id": 45,
+      "title": "White BMW on the Road",
+      "category": "Cars",
+      "color": "White",
+      "hex": "#D3D0C9",
+      "resolution": "3087x2058",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jon-koop-khYVyHiNZo0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jon-koop-khYVyHiNZo0-unsplash.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Silver Sports Car",
+      "category": "Cars",
+      "color": "Silver",
+      "hex": "#AEB3B5",
+      "resolution": "5081x3197",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jonathan-daniels-8-O31ObaVSk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jonathan-daniels-8-O31ObaVSk-unsplash.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Mustang in a Field",
+      "category": "Cars",
+      "color": "White",
+      "hex": "#B8B7AD",
+      "resolution": "5051x3276",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jorgen-hendriksen-wQ-JkefGRq8-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/jorgen-hendriksen-wQ-JkefGRq8-unsplash.jpg"
+    },
+    {
+      "id": 48,
+      "title": "Lone Tree at Purple Dusk",
+      "category": "Nature",
+      "color": "Purple",
+      "hex": "#655B70",
+      "resolution": "5128x3419",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ken-cheung-KonWFWUaAuk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ken-cheung-KonWFWUaAuk-unsplash.jpg"
+    },
+    {
+      "id": 49,
+      "title": "Modern White Building",
+      "category": "Architecture",
+      "color": "Blue",
+      "hex": "#9DAFC0",
+      "resolution": "5184x3774",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/logan-deborde-J65Lk2j0R1Q-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/logan-deborde-J65Lk2j0R1Q-unsplash.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Purple Dusk over the Sea",
+      "category": "Nature",
+      "color": "Purple",
+      "hex": "#756985",
+      "resolution": "6700x4467",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/luca-micheli-ruWkmt3nU58-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/luca-micheli-ruWkmt3nU58-unsplash.jpg"
+    },
+    {
+      "id": 51,
+      "title": "Moon in a Blue Sky",
+      "category": "Space",
+      "color": "Blue",
+      "hex": "#627EA0",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/marcus-dall-col-c6xc1KTp1sI-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/marcus-dall-col-c6xc1KTp1sI-unsplash.jpg"
+    },
+    {
+      "id": 52,
+      "title": "Black Abstract Ribbon",
+      "category": "Abstract",
+      "color": "Black",
+      "hex": "#292A2C",
+      "resolution": "3456x2304",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/mark-eder-R9OS29xJb-8-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/mark-eder-R9OS29xJb-8-unsplash.jpg"
+    },
+    {
+      "id": 53,
+      "title": "Turquoise Beach and Palm",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#47A9AC",
+      "resolution": "4856x3238",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/marlene-celine-nordvik-65_sFYsNXtg-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/marlene-celine-nordvik-65_sFYsNXtg-unsplash.jpg"
+    },
+    {
+      "id": 54,
+      "title": "Alpine Lake and Mountains",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#487788",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/martin-martz-xjd0WUkltQo-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/martin-martz-xjd0WUkltQo-unsplash.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Palm Trees at Sunset",
+      "category": "Nature",
+      "color": "Orange",
+      "hex": "#C5744A",
+      "resolution": "5760x3840",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/matthew-hicks-k9oaPaG8EQw-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/matthew-hicks-k9oaPaG8EQw-unsplash.jpg"
+    },
+    {
+      "id": 56,
+      "title": "Cars beneath Mount Fuji",
+      "category": "Cars",
+      "color": "Blue",
+      "hex": "#546C7D",
+      "resolution": "5161x2907",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/melih-karaahmet-Tkz9YXDn3FY-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/melih-karaahmet-Tkz9YXDn3FY-unsplash.jpg"
+    },
+    {
+      "id": 57,
+      "title": "Japanese Cars at Mount Fuji",
+      "category": "Cars",
+      "color": "Blue",
+      "hex": "#52677C",
+      "resolution": "5098x2872",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/melih-karaahmet-fb-Yqt_f9DQ-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/melih-karaahmet-fb-Yqt_f9DQ-unsplash.jpg"
+    },
+    {
+      "id": 58,
+      "title": "Minimal Blue Dunes",
+      "category": "Minimal",
+      "color": "Blue",
+      "hex": "#263D5A",
+      "resolution": "3840x2160",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/meow-meow-coy_MhYMLHs-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/meow-meow-coy_MhYMLHs-unsplash.jpg"
+    },
+    {
+      "id": 59,
+      "title": "Dark Porsche",
+      "category": "Cars",
+      "color": "Black",
+      "hex": "#292A2B",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/mike-iukhtenko-a2kD4b0KK4s-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/mike-iukhtenko-a2kD4b0KK4s-unsplash.jpg"
+    },
+    {
+      "id": 60,
+      "title": "Monochrome Abstract Loop",
+      "category": "Abstract",
+      "color": "Gray",
+      "hex": "#888888",
+      "resolution": "3000x2000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/milad-fakurian-DjjaZybYx4I-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/milad-fakurian-DjjaZybYx4I-unsplash.jpg"
+    },
+    {
+      "id": 61,
+      "title": "Tropical Beach from Above",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#4CA9B1",
+      "resolution": "3992x2755",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/nattu-adnan-atSUvc1hMwk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/nattu-adnan-atSUvc1hMwk-unsplash.jpg"
+    },
+    {
+      "id": 62,
+      "title": "Turquoise Lake and Mountains",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#53AEB3",
+      "resolution": "9504x6336",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/nick-h--LQ9-V0I2gc-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/nick-h--LQ9-V0I2gc-unsplash.jpg"
+    },
+    {
+      "id": 63,
+      "title": "Palm Sunset",
+      "category": "Nature",
+      "color": "Pink",
+      "hex": "#C77B79",
+      "resolution": "8121x4566",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/noir-N3p9BsO-6E4-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/noir-N3p9BsO-6E4-unsplash.jpg"
+    },
+    {
+      "id": 64,
+      "title": "Green Subaru",
+      "category": "Cars",
+      "color": "Green",
+      "hex": "#4B664D",
+      "resolution": "4896x3264",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/oleg-laptev-N5laAm-SIIk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/oleg-laptev-N5laAm-SIIk-unsplash.jpg"
+    },
+    {
+      "id": 65,
+      "title": "Purple Abstract Swoosh",
+      "category": "Abstract",
+      "color": "Purple",
+      "hex": "#5D477E",
+      "resolution": "7952x5304",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/oskar-kadaksoo-FCtxHTGLId8-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/oskar-kadaksoo-FCtxHTGLId8-unsplash.jpg"
+    },
+    {
+      "id": 66,
+      "title": "Teal Abstract Wall",
+      "category": "Abstract",
+      "color": "Turquoise",
+      "hex": "#4D8985",
+      "resolution": "3976x2641",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/patrik-storm-alstra-pictures-eDyallVm_8A-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/patrik-storm-alstra-pictures-eDyallVm_8A-unsplash.jpg"
+    },
+    {
+      "id": 67,
+      "title": "Shanghai Skyline at Sunset",
+      "category": "Architecture",
+      "color": "Orange",
+      "hex": "#C87955",
+      "resolution": "7500x5000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pawel-czerwinski-FAlYVtV1kRg-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pawel-czerwinski-FAlYVtV1kRg-unsplash.jpg"
+    },
+    {
+      "id": 68,
+      "title": "Dark Porsche in Monochrome",
+      "category": "Cars",
+      "color": "Black",
+      "hex": "#323436",
+      "resolution": "4738x3159",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pierre-chatel-innocenti-pxoZSTdAzeU-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pierre-chatel-innocenti-pxoZSTdAzeU-unsplash.jpg"
+    },
+    {
+      "id": 69,
+      "title": "Alpine Lake with Boats",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#547C8C",
+      "resolution": "5979x3986",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pietro-de-grandi-T7K4aEPoGGk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/pietro-de-grandi-T7K4aEPoGGk-unsplash.jpg"
+    },
+    {
+      "id": 70,
+      "title": "Palm Silhouette at Sunset",
+      "category": "Nature",
+      "color": "Orange",
+      "hex": "#C36D3D",
+      "resolution": "5184x3456",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/prometey-sanchez-noskov-c6M7AoevSXE-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/prometey-sanchez-noskov-c6M7AoevSXE-unsplash.jpg"
+    },
+    {
+      "id": 71,
+      "title": "Racing Cars in Drift",
+      "category": "Cars",
+      "color": "Red",
+      "hex": "#9A483D",
+      "resolution": "5184x3456",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ralfs-blumbergs--EXF9shcTO0-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/ralfs-blumbergs--EXF9shcTO0-unsplash.jpg"
+    },
+    {
+      "id": 72,
+      "title": "Coastal Landscape",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#54839B",
+      "resolution": "5472x3648",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/richard-ciraulo-e9uOssEwwjo-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/richard-ciraulo-e9uOssEwwjo-unsplash.jpg"
+    },
+    {
+      "id": 73,
+      "title": "Abstract Landscape",
+      "category": "Abstract",
+      "color": "Blue",
+      "hex": "#536B82",
+      "resolution": "5120x2880",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/richard-horvath-cPccYbPrF-A-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/richard-horvath-cPccYbPrF-A-unsplash.jpg"
+    },
+    {
+      "id": 74,
+      "title": "Mountain Landscape",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#54768A",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/rodan-can-6cqJPeTIuls-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/rodan-can-6cqJPeTIuls-unsplash.jpg"
+    },
+    {
+      "id": 75,
+      "title": "Forest Landscape",
+      "category": "Nature",
+      "color": "Green",
+      "hex": "#46634E",
+      "resolution": "8192x5464",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/royce-fonseca-bsWh6w4nQio-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/royce-fonseca-bsWh6w4nQio-unsplash.jpg"
+    },
+    {
+      "id": 76,
+      "title": "Minimal Abstract Wallpaper",
+      "category": "Abstract",
+      "color": "Blue",
+      "hex": "#536B82",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/saif71-com-IHYoOsWkufQ-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/saif71-com-IHYoOsWkufQ-unsplash.jpg"
+    },
+    {
+      "id": 77,
+      "title": "Mountain Landscape",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#536E7A",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/samuel-scrimshaw-2oFdVd00xOg-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/samuel-scrimshaw-2oFdVd00xOg-unsplash.jpg"
+    },
+    {
+      "id": 78,
+      "title": "Coastal Nature",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#4D9EA3",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/samuele-errico-piccarini-FMbWFDiVRPs-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/samuele-errico-piccarini-FMbWFDiVRPs-unsplash.jpg"
+    },
+    {
+      "id": 79,
+      "title": "Minimal Desert Landscape",
+      "category": "Minimal",
+      "color": "Beige",
+      "hex": "#B89C7C",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sarah-dorweiler-9Z1KRIfpBTM-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sarah-dorweiler-9Z1KRIfpBTM-unsplash.jpg"
+    },
+    {
+      "id": 80,
+      "title": "Tropical Ocean",
+      "category": "Nature",
+      "color": "Turquoise",
+      "hex": "#399EA7",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sean-oulashin-KMn4VEeEPR8-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sean-oulashin-KMn4VEeEPR8-unsplash.jpg"
+    },
+    {
+      "id": 81,
+      "title": "Mountain Landscape",
+      "category": "Nature",
+      "color": "Blue",
+      "hex": "#526D82",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sergey-koznov-7CI6l0yUZ7M-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/sergey-koznov-7CI6l0yUZ7M-unsplash.jpg"
+    },
+    {
+      "id": 82,
+      "title": "Gaming Setup",
+      "category": "Gaming",
+      "color": "Purple",
+      "hex": "#6C5A86",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/spencer-demera-TPC5UEQPK9E-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/spencer-demera-TPC5UEQPK9E-unsplash.jpg"
+    },
+    {
+      "id": 83,
+      "title": "Abstract Artwork",
+      "category": "Abstract",
+      "color": "Purple",
+      "hex": "#725C85",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/stefan-rodriguez-2AovfzYV3rc-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/stefan-rodriguez-2AovfzYV3rc-unsplash.jpg"
+    },
+    {
+      "id": 84,
+      "title": "Forest Landscape",
+      "category": "Nature",
+      "color": "Green",
+      "hex": "#48634D",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tobias-keller-2ecH5Lw3zSk-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tobias-keller-2ecH5Lw3zSk-unsplash.jpg"
+    },
+    {
+      "id": 85,
+      "title": "City Architecture",
+      "category": "Architecture",
+      "color": "Gray",
+      "hex": "#777B7D",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tobias-rademacher-NuBvAE6VfSM-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tobias-rademacher-NuBvAE6VfSM-unsplash.jpg"
+    },
+    {
+      "id": 86,
+      "title": "Abstract Wallpaper",
+      "category": "Abstract",
+      "color": "Blue",
+      "hex": "#526B83",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/traf-sL7w1eUfHJQ-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/traf-sL7w1eUfHJQ-unsplash.jpg"
+    },
+    {
+      "id": 87,
+      "title": "Nature Landscape",
+      "category": "Nature",
+      "color": "Green",
+      "hex": "#4F745B",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tyler-clemmensen-d1Jum1vVLew-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/tyler-clemmensen-d1Jum1vVLew-unsplash.jpg"
+    },
+    {
+      "id": 88,
+      "title": "Anime Illustration",
+      "category": "Anime",
+      "color": "Blue",
+      "hex": "#5579A1",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/venson-chou-nD2BjSLt0uE-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/venson-chou-nD2BjSLt0uE-unsplash.jpg"
+    },
+    {
+      "id": 89,
+      "title": "Gaming Wallpaper",
+      "category": "Gaming",
+      "color": "Purple",
+      "hex": "#725A9C",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/vinicius-amnx-amano-ygLqbeGZq8A-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/vinicius-amnx-amano-ygLqbeGZq8A-unsplash.jpg"
+    },
+    {
+      "id": 90,
+      "title": "Abstract Wallpaper",
+      "category": "Abstract",
+      "color": "Blue",
+      "hex": "#536F8A",
+      "resolution": "6000x4000",
+      "thumbnail": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/yuvraj-singh-0L2Y19nsYmY-unsplash.jpg",
+      "original": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/yuvraj-singh-0L2Y19nsYmY-unsplash.jpg"
     }
   ]
 }
